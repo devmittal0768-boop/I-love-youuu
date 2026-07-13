@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>I Love You punam ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1.5rem;
+            background: linear-gradient(145deg, #150a12 0%, #351e2c 45%, #1c0d18 100%);
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 780px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 3rem;
+            padding: 3rem 2.5rem;
+            border: 1px solid rgba(255, 143, 163, 0.12);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        /* --- Big "I love you" --- */
+        .big-love {
+            font-size: 4.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            line-height: 1.1;
+            background: linear-gradient(135deg, #fda4af, #fb7185, #fda4af);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 60px rgba(251, 113, 133, 0.2);
+            margin-bottom: 0.2rem;
+        }
+
+        .big-love .heart {
+            display: inline-block;
+            animation: pulse 1.6s ease-in-out infinite;
+            background: linear-gradient(135deg, #fda4af, #fb7185);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 5rem;
+            line-height: 1;
+        }
+
+        .sub-love {
+            font-size: 1.9rem;
+            font-weight: 300;
+            color: #fbc4d0;
+            letter-spacing: 3px;
+            margin-bottom: 2.2rem;
+            text-shadow: 0 0 20px rgba(255, 143, 163, 0.15);
+        }
+
+        .sub-love .name-highlight {
+            font-weight: 600;
+            color: #fda4af;
+            letter-spacing: 2px;
+        }
+
+        /* --- Sections --- */
+        .section {
+            margin-bottom: 2.8rem;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: 2.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.8rem;
+            color: #fbc4d0;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .section-title .icon {
+            font-size: 2.2rem;
+        }
+
+        /* --- Letter --- */
+        .letter-content {
+            font-size: 1.4rem;
+            line-height: 2.2;
+            color: #f5e4ea;
+            font-weight: 400;
+            text-align: left;
+            padding: 0.8rem 0.2rem;
+            white-space: pre-wrap;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .letter-content .greeting {
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: #fda4af;
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .letter-content .signoff {
+            font-weight: 700;
+            font-size: 1.7rem;
+            color: #fda4af;
+            margin-top: 1rem;
+            display: block;
+        }
+
+        /* --- Reasons --- */
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 1rem;
+            text-align: center;
+        }
+
+        .reason-item {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 1.6rem;
+            padding: 1.2rem 0.6rem;
+            border: 1px solid rgba(255, 143, 163, 0.08);
+            transition: 0.25s;
+            backdrop-filter: blur(4px);
+        }
+
+        .reason-item:hover {
+            background: rgba(255, 143, 163, 0.08);
+            border-color: rgba(255, 143, 163, 0.2);
+            transform: translateY(-3px);
+        }
+
+        .reason-item .icon {
+            font-size: 2.6rem;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        .reason-item .text {
+            font-weight: 500;
+            font-size: 1.1rem;
+            color: #f5e4ea;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        /* --- "You are mine" --- */
+        .mine-statement {
+            font-size: 4rem;
+            font-weight: 800;
+            letter-spacing: 4px;
+            margin-top: 1.2rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #fda4af, #fb7185, #fda4af);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 50px rgba(251, 113, 133, 0.25);
+            line-height: 1.2;
+        }
+
+        .mine-statement .heart-small {
+            font-size: 3.5rem;
+            -webkit-text-fill-color: initial;
+            color: #fb7185;
+            display: inline-block;
+            animation: pulse 1.8s ease-in-out infinite;
+        }
+
+        /* --- Footer --- */
+        .footer {
+            text-align: center;
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.35);
+            margin-top: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .footer .heart {
+            color: #fb7185;
+            display: inline-block;
+            animation: pulse 1.8s ease-in-out infinite;
+            font-size: 1.1rem;
+        }
+
+        /* --- Animations --- */
+        @keyframes pulse {
+            0%,
+            100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 600px) {
+            .container {
+                padding: 2rem 1.2rem;
+                border-radius: 2rem;
+            }
+            .big-love {
+                font-size: 3.4rem;
+            }
+            .big-love .heart {
+                font-size: 3.6rem;
+            }
+            .sub-love {
+                font-size: 1.3rem;
+                letter-spacing: 1.5px;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+            .letter-content {
+                font-size: 1.15rem;
+                line-height: 1.9;
+            }
+            .letter-content .greeting {
+                font-size: 1.5rem;
+            }
+            .letter-content .signoff {
+                font-size: 1.4rem;
+            }
+            .reasons-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 0.7rem;
+            }
+            .reason-item .text {
+                font-size: 0.95rem;
+            }
+            .mine-statement {
+                font-size: 2.8rem;
+            }
+            .mine-statement .heart-small {
+                font-size: 2.6rem;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .reasons-grid {
+                grid-template-columns: 1fr;
+            }
+            .big-love {
+                font-size: 2.8rem;
+            }
+            .big-love .heart {
+                font-size: 3rem;
+            }
+            .container {
+                padding: 1.5rem 0.8rem;
+            }
+            .mine-statement {
+                font-size: 2.2rem;
+            }
+            .mine-statement .heart-small {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- BIG "I LOVE YOU" -->
+        <div class="big-love">
+            I <span class="heart">❤️</span> You
+        </div>
+        <div class="sub-love">
+            more than all the stars above, <span class="name-highlight">punam</span>
+        </div>
+
+        <!-- LOVE LETTER -->
+        <div class="section">
+            <div class="section-title">
+                <span class="icon">💌</span> A letter for you
+            </div>
+            <div class="letter-content" id="loveLetter">
+                <span class="greeting">My dearest punam,</span>
+
+               Hii bubuu, aah aaj kl lag la h ki m apko time de pa rha hu..yaya m starting se chata tha ki aapko aaise hi samay de payu.. yl ham jitna pyal klte h naa unta koi ni kl sakta h...aul aaj to jo ghume time bhi aap mele sath vdo call m the uuf yll iitna aacha lag la thha mlkoo na no wordds to expresss bs aaise hi lhena h hamko hainnaa meriii jaannuu mellii puuuuuuu...muuwwhhaa💋💋
+
+               <span class="signoff">Forever aapkaa puuu..,<p/>with all my heart ❤️</span>
+            </div>
+        </div>
+
+        <!-- REASONS -->
+        <div class="section">
+            <div class="section-title">
+                <span class="icon">✨</span> Why I love you so much
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-item"><span class="icon">😊</span><span class="text">Your smile lights up my world</span></div>
+                <div class="reason-item"><span class="icon">🧠</span><span class="text">Your brilliant, beautiful mind</span></div>
+                <div class="reason-item"><span class="icon">💪</span><span class="text">Your strength &amp; courage</span></div>
+                <div class="reason-item"><span class="icon">❤️</span><span class="text">Your endless kindness</span></div>
+                <div class="reason-item"><span class="icon">😂</span><span class="text">Your laugh is my favourite sound</span></div>
+                <div class="reason-item"><span class="icon">🌟</span><span class="text">You make me a better person</span></div>
+                <div class="reason-item"><span class="icon">🌹</span><span class="text">You're beautiful inside &amp; out</span></div>
+                <div class="reason-item"><span class="icon">💎</span><span class="text">You're truly one of a kind</span></div>
+            </div>
+        </div>
+
+        <!-- "YOU ARE MINE" - big & bold -->
+        <div class="mine-statement">
+            you are mine <span class="heart-small">💖</span>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+       You deserve all the love in the world melii jjaaaann..
+        </div>
+
+    </div>
+
+</body>
+</html>
